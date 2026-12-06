@@ -1,0 +1,6 @@
+{
+  "name": "Nirmala — Suaka, Pendampingan, dan Advokasi",
+  "description": "Layanan informasi aman, direktori lembaga pendampingan, dan panduan keselamatan tiga fase yang inklusif dan menjaga kerahasiaan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
